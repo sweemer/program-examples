@@ -1,0 +1,13 @@
+[package]
+name = "pyth-native"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+solana-program = "1.18.12"
+pyth-solana-receiver-sdk = "0.2.0"
+
+[lib]
+crate-type = ["cdylib", "lib"]
